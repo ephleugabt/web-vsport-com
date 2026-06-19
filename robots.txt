@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ephleugabt.github.io/web-vsport-com/sitemap.xml
